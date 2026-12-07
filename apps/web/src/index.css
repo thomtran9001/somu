@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Bảng màu lấy từ mockup */
+@theme {
+  --color-brand: #1f6b45;
+  --color-brand-2: #2f855a;
+  --color-brand-dark: #143d2b;
+  --color-brand-nav: #275a41;
+  --color-soft: #eaf6ef;
+  --color-bg: #f3f6f4;
+  --color-ink: #1c2721;
+  --color-muted: #6f7d74;
+  --color-line: #e2e9e5;
+  --color-danger: #c0392b;
+  --color-ga: #2f855a;
+  --color-gb: #2b6cb0;
+  --color-gc: #dd7a1c;
+  --color-gd: #8e44ad;
+  --font-sans: Inter, "Segoe UI", "Noto Sans Khmer", "Khmer OS", Arial, sans-serif;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-bg text-ink antialiased; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+input, select, textarea, button { font: inherit; }
+@layer components {
+  /* Chữ >= 16px trên input để iOS không tự phóng to khi focus */
+  .input, .select, .textarea { @apply w-full min-h-11 rounded-lg border border-line bg-white px-3 py-2 text-base outline-none transition focus:border-brand-2 focus:ring-2 focus:ring-brand-2/20 disabled:bg-gray-50 disabled:text-muted; }
+  .textarea { @apply min-h-20; }
+  .btn, .btn-primary, .btn-soft, .btn-ghost, .btn-danger { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-extrabold transition active:scale-[.98] disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-brand text-white hover:bg-brand-2; }
+  .btn-soft { @apply bg-soft text-brand hover:bg-[#dcefe4]; }
+  .btn-ghost { @apply border border-line bg-white text-ink hover:bg-gray-50; }
+  .btn-danger { @apply bg-[#fdecea] text-danger hover:bg-[#fadbd7]; }
+  .btn-sm { @apply min-h-9 px-3 py-1.5 text-xs; }
+  .card { @apply rounded-2xl border border-line bg-white p-4 shadow-[0_4px_16px_rgba(20,61,43,.055)] sm:p-5; }
+  .label { @apply mb-1.5 block text-xs font-bold text-muted; }
+  .badge, .badge-done, .badge-wait, .badge-partial, .badge-missing, .badge-gray { @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-bold whitespace-nowrap; }
+  .badge-done { @apply bg-soft text-brand; }
+  .badge-wait { @apply bg-[#fff4e5] text-[#a56b00]; }
+  .badge-partial { @apply bg-[#e9efff] text-[#3558a8]; }
+  .badge-missing { @apply bg-[#fdecea] text-[#b33a2f]; }
+  .badge-gray { @apply bg-gray-100 text-gray-600; }
+  .table-wrap { @apply overflow-x-auto rounded-xl border border-line bg-white; -webkit-overflow-scrolling: touch; }
+  .tbl { @apply w-full border-collapse text-sm; }
+  .tbl th { @apply h-11 bg-[#f6f8f7] px-3 py-2 text-left text-[11px] font-extrabold uppercase tracking-wide whitespace-nowrap text-[#5e6d64]; }
+  .tbl td { @apply border-t border-line px-3 py-2.5 align-middle; }
+  .tbl tbody tr:hover { @apply bg-[#fafcfb]; }
+  .empty { @apply p-8 text-center text-sm text-muted; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+  .print-area { box-shadow: none !important; border: 0 !important; }
+}

@@ -1,0 +1,1248 @@
+[
+ {
+  "teamCode": "1",
+  "pc": 1,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 741,
+    "rows": "1-8",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 2,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 746,
+    "rows": "9-16",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 3,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 726,
+    "rows": "17-24",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 4,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 734,
+    "rows": "25-32",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 5,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 741,
+    "rows": "33-40",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 6,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 750,
+    "rows": "41-49",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 7,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 758,
+    "rows": "50-58",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 8,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 748,
+    "rows": "59-67",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 9,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 708,
+    "rows": "68-75",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 10,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.018",
+    "lotName": "B1",
+    "age": 5,
+    "trees": 772,
+    "rows": "76-84",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 11,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.14.002",
+    "lotName": "A1",
+    "age": 4,
+    "trees": 740,
+    "rows": "1-11",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 12,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.14.002",
+    "lotName": "A1",
+    "age": 4,
+    "trees": 511,
+    "rows": "12-22",
+    "mode": "",
+    "note": ""
+   },
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.001",
+    "lotName": "A1",
+    "age": 5,
+    "trees": 236,
+    "rows": "12-22",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 13,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.001",
+    "lotName": "A1",
+    "age": 5,
+    "trees": 737,
+    "rows": "23-31",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 14,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.001",
+    "lotName": "A1",
+    "age": 5,
+    "trees": 770,
+    "rows": "32-40",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 15,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.001",
+    "lotName": "A1",
+    "age": 5,
+    "trees": 775,
+    "rows": "41-49",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 16,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.001",
+    "lotName": "A1",
+    "age": 5,
+    "trees": 797,
+    "rows": "50-58",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 17,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.001",
+    "lotName": "A1",
+    "age": 5,
+    "trees": 771,
+    "rows": "59-67",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 18,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.001",
+    "lotName": "A1",
+    "age": 5,
+    "trees": 734,
+    "rows": "68-75",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 19,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.001",
+    "lotName": "A1",
+    "age": 5,
+    "trees": 813,
+    "rows": "76-84",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 20,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 753,
+    "rows": "1-5",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 21,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 762,
+    "rows": "6-10",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 22,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 715,
+    "rows": "11-15",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 23,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 692,
+    "rows": "16-20",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 24,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 791,
+    "rows": "21-26",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 25,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 729,
+    "rows": "27-31",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 26,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 736,
+    "rows": "32-36",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 27,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 691,
+    "rows": "37-41",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 28,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 682,
+    "rows": "42-46",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 29,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 700,
+    "rows": "47-51",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 30,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 712,
+    "rows": "52-56",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 31,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 763,
+    "rows": "57-61",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 32,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 714,
+    "rows": "62-66",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 33,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 758,
+    "rows": "67-72",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 34,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 661,
+    "rows": "73-77",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 35,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.019",
+    "lotName": "B2",
+    "age": 6,
+    "trees": 769,
+    "rows": "78-84",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 36,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.14.004",
+    "lotName": "A2",
+    "age": 4,
+    "trees": 639,
+    "rows": "1-7",
+    "mode": "",
+    "note": ""
+   },
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.b",
+    "lotName": "A2",
+    "age": 4,
+    "trees": 119,
+    "rows": "1-7",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 37,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.a",
+    "lotName": "A2",
+    "age": 5,
+    "trees": 746,
+    "rows": "8-14",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 38,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.a",
+    "lotName": "A2",
+    "age": 5,
+    "trees": 884,
+    "rows": "15-21",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 39,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.a",
+    "lotName": "A2",
+    "age": 5,
+    "trees": 800,
+    "rows": "22-28",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 40,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.a",
+    "lotName": "A2",
+    "age": 5,
+    "trees": 805,
+    "rows": "29-35",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 41,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.a",
+    "lotName": "A2",
+    "age": 5,
+    "trees": 857,
+    "rows": "36-45",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 42,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.a",
+    "lotName": "A2",
+    "age": 5,
+    "trees": 816,
+    "rows": "46-60",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 43,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.a",
+    "lotName": "A2",
+    "age": 5,
+    "trees": 775,
+    "rows": "61-72",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 44,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.003.a",
+    "lotName": "A2",
+    "age": 5,
+    "trees": 783,
+    "rows": "73-85",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 45,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 692,
+    "rows": "1-5",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 46,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 713,
+    "rows": "6-10",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 47,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 713,
+    "rows": "11-15",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 48,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 714,
+    "rows": "16-21",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 49,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 734,
+    "rows": "22-26",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 50,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 722,
+    "rows": "27-31",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 51,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 698,
+    "rows": "32-36",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 52,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 698,
+    "rows": "37-41",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 53,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 719,
+    "rows": "42-46",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 54,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 748,
+    "rows": "47-52",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 55,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 698,
+    "rows": "53-57",
+    "mode": "",
+    "note": ""
+   },
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.021",
+    "lotName": "B3",
+    "age": 5,
+    "trees": 432,
+    "rows": "53-57",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 56,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.12.020",
+    "lotName": "B3",
+    "age": 7,
+    "trees": 634,
+    "rows": "58-62",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 57,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.12.020",
+    "lotName": "B3",
+    "age": 7,
+    "trees": 616,
+    "rows": "63-67",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 58,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.12.020",
+    "lotName": "B3",
+    "age": 7,
+    "trees": 622,
+    "rows": "68-72",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 59,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.12.020",
+    "lotName": "B3",
+    "age": 7,
+    "trees": 699,
+    "rows": "73-78",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 60,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.12.020",
+    "lotName": "B3",
+    "age": 7,
+    "trees": 710,
+    "rows": "79-84",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 61,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 723,
+    "rows": "1-8",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 62,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 761,
+    "rows": "9-16",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 63,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 798,
+    "rows": "17-24",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 64,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 796,
+    "rows": "25-32",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 65,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 710,
+    "rows": "33-39",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 66,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 773,
+    "rows": "40-47",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 67,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 785,
+    "rows": "48-55",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 68,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 710,
+    "rows": "56-62",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 69,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 789,
+    "rows": "63-70",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 70,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 688,
+    "rows": "71-77",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 71,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.030",
+    "lotName": "C1",
+    "age": 5,
+    "trees": 685,
+    "rows": "72-84",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 72,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.031",
+    "lotName": "C2",
+    "age": 5,
+    "trees": 789,
+    "rows": "1-5",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 73,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.031",
+    "lotName": "C2",
+    "age": 5,
+    "trees": 642,
+    "rows": "6-9",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 74,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.031",
+    "lotName": "C2",
+    "age": 5,
+    "trees": 786,
+    "rows": "10-14",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 75,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.031",
+    "lotName": "C2",
+    "age": 5,
+    "trees": 793,
+    "rows": "15-19",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "teamCode": "1",
+  "pc": 76,
+  "lots": [
+   {
+    "garden": "A",
+    "lotId": "5.16TS.N1.13.031",
+    "lotName": "C2",
+    "age": 5,
+    "trees": 797,
+    "rows": "20-24",
+    "mode": "",
+    "note": ""
+   }
+  ]
+ }
+]

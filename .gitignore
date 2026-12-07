@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+.env
+*.local
+coverage/
+playwright-report/
+test-results/
+apps/mobile/android/app/build/
+apps/mobile/android/.gradle/
+apps/mobile/ios/App/Pods/
+apps/mobile/ios/App/build/
+backups/*.dump
+.DS_Store
+# Bản sao web assets do `cap sync` sinh ra
+apps/mobile/android/app/src/main/assets/public/
+apps/mobile/android/app/src/main/assets/capacitor.config.json
+apps/mobile/ios/App/App/public/
+apps/mobile/ios/App/App/capacitor.config.json

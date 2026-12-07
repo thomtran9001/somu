@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Siêm Riệp</string>
+    <string name="title_activity_main">Siêm Riệp</string>
+    <string name="package_name">vn.vrg.siemriep.fieldops</string>
+    <string name="custom_url_scheme">vn.vrg.siemriep.fieldops</string>
+</resources>

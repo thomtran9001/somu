@@ -1,0 +1,33 @@
+{
+  "name": "cao-su-siem-riep",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Cổng Siêm Riệp — ứng dụng vận hành vườn cao su Offline-First (Web, PWA, Android, iOS)",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:api": "npm run dev -w @cs/api",
+    "dev:web": "npm run dev -w @cs/web",
+    "db:generate": "npm run generate -w @cs/database",
+    "db:migrate": "npm run migrate -w @cs/database",
+    "db:seed": "npm run seed -w @cs/database",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:unit": "vitest run --project unit",
+    "test:e2e": "playwright test -c tests/e2e/playwright.config.ts",
+    "build": "npm run build -w @cs/api && npm run build -w @cs/web",
+    "mobile:sync": "npm run build -w @cs/web && npm run sync -w @cs/mobile"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
